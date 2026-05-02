@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+.env
+quantpilot.db
+apps/api/quantpilot.db
+.codex-logs/
+dist/
+coverage/
+
